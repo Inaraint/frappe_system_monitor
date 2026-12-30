@@ -9,7 +9,7 @@ authors = [{ name = "Anthony Emmanuel", email = "hackacehuawei@gmail.com" }]
 readme = "README.md"
 license = { file = "license.txt" }
 dynamic = ["version"]
-dependencies = []
+dependencies = ["psutil>=6,<8"]
 
 [tool.bench.frappe-dependencies]
 frappe = ">=16.0.0,<17.0.0"
